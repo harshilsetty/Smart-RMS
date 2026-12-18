@@ -30,6 +30,11 @@ jobs:
       run: |
         python scripts/seed_mock_data.py
 
+    - name: Ingest Knowledge Base into ChromaDB
+      run: |
+        cd backend
+        python ingest_to_chroma.py
+
     - name: Run Backend Pytest Suite
       run: |
         cd backend

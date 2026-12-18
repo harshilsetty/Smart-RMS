@@ -12,11 +12,15 @@ Run from the backend directory:
 from app.rag.chroma_store import ChromaVectorStore
 from app.rag.retriever import PolicyRetriever
 from app.rag.embeddings import get_embedding_provider
+from ingest_to_chroma import main as ingest_chroma_knowledge
 
 
 def get_chroma_retriever() -> PolicyRetriever:
     """Builds a PolicyRetriever backed by the real ChromaVectorStore."""
     store = ChromaVectorStore(embedding_provider=get_embedding_provider())
+    if store.collection.count() == 0:
+        ingest_chroma_knowledge()
+        store = ChromaVectorStore(embedding_provider=get_embedding_provider())
     return PolicyRetriever(vector_store=store)
 
 
