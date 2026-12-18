@@ -5,7 +5,7 @@
 Traditional RAG systems split text arbitrarily every $N$ characters, fragmenting statutory policy clauses and destroying contextual meaning. Smart RMS implements `SemanticDocumentChunker`:
 
 - **Section-Level Boundaries**: Splits documents strictly along designated sections and statutory clauses.
-- **Clause Preservation**: Preserves the full clause identifier (e.g. `Clause 4.1 (Continuous Assessment Discrepancy Redressal)`).
+- **Clause Preservation**: Preserves the full clause identifier (e.g. `Clause 4.1 (Coursework Assessment Discrepancy Redressal)`).
 - **Metadata Attachment**: Every chunk embeds statutory metadata:
   - `chunk_id`
   - `document_id`

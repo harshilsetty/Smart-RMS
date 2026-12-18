@@ -20,7 +20,7 @@ University relationship management systems process confidential student and inst
 |---|---|---|---|
 | **Phone Number** | International & domestic mobile patterns (`+91`, `10-digit`) | `[REDACTED_PHONE]` | Mask with placeholder |
 | **Registration Number** | Academic ID formats (e.g., `1220XXXX`, `REG-202X-XXXX`) | `[REDACTED_REG_NO]` | Reversible token hash |
-| **Email Address** | Regex RFC 5322 compliance (`*@*.lpu.in`, `*@gmail.com`) | `[REDACTED_EMAIL]` | Mask with placeholder |
+| **Email Address** | Regex RFC 5322 compliance (`*@*.edu.example`, `*@gmail.com`) | `[REDACTED_EMAIL]` | Mask with placeholder |
 | **National ID / Aadhaar** | 12-digit numeric sequences & passport formats | `[REDACTED_ID]` | Mask with placeholder |
 | **Financial Identifiers** | Bank accounts, UPI IDs, Transaction reference numbers | `[REDACTED_TXN_ID]` | Mask with placeholder |
 

@@ -8,7 +8,7 @@ A concise summary of the pull request and what problem it resolves.
 - [ ] Documentation update
 
 ## Verification & Testing
-- [ ] Ran `pytest tests/ -v` locally and all tests passed.
+- [ ] Ran `pytest tests/ -v` locally without regressions.
 - [ ] Tested on Staff Copilot UI dashboard.
 - [ ] Validated with synthetic data fixtures.
 

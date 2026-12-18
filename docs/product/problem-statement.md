@@ -2,7 +2,7 @@
 
 ## 1. Context
 
-Large modern universities with tens of thousands of enrolled students (such as Lovely Professional University) maintain student grievance portals (Relationship Management Systems / RMS). Through these portals, students submit queries, complaints, and service requests regarding academics, exams, hostel living, fee transactions, scholarships, and administrative services.
+Large modern universities with tens of thousands of enrolled students maintain student grievance portals (Relationship Management Systems / RMS). Through these portals, students submit queries, complaints, and service requests regarding academics, exams, hostel living, fee transactions, scholarships, and administrative services.
 
 ---
 

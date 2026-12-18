@@ -37,6 +37,6 @@ Smart RMS defines four primary user personas to model university operations, sec
 ### 2.4. Student / Grievant (End User / Upstream)
 - **Role:** Enrolled student, alumnus, or parent submitting a grievance.
 - **Interaction:**
-  - Submits ticket via university web/mobile portal (e.g., LPU UMS).
+  - Submits ticket via university web/mobile portal (e.g., institutional UMS).
   - Receives timely, transparent, policy-grounded official responses.
   - Note: Students interact via their student portal and do not access the internal Smart RMS staff dashboard.

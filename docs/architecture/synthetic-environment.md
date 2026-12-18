@@ -2,7 +2,7 @@
 
 ## 1. Overview & Purpose
 
-The Synthetic University Environment provides a production-grade simulation of a large-scale university administrative ecosystem (modelled after Lovely Professional University - LPU).
+The Synthetic University Environment provides a production-grade simulation of a large-scale university administrative ecosystem (modelled after a multi-department institutional administration).
 
 ### Primary Principles:
 1. **Zero Real PII**: No real student names, registration numbers, phone numbers, or email addresses are stored. All identities are generated with synthetic prefixes (e.g. `STU-SYN-8492`, `REG-2023-8492`).

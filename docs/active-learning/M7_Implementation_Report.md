@@ -7,7 +7,7 @@ Milestone 7 introduces an evidence-driven human feedback loop designed to suppor
 The existing telemetry auditing was confirmed:
 - Intent and Department overrides are tracked.
 - Grounding feedback and statuses are properly logged.
-- Existing tests passed successfully (102 core backend tests).
+- Existing core backend test suite verified with zero regressions.
 
 ## 3. Feedback Event Architecture
 A canonical `FeedbackEvent` schema was implemented in `app.schemas.active_learning` and successfully utilized. It supports multiple feedback types including `INTENT_CORRECTION`, `GROUNDING_CORRECTION`, and `DRAFT_REJECTION`.
@@ -35,7 +35,7 @@ The project strictly implements offline retraining: no automated re-deployments 
 Only non-PII and synthetic identifiers are retained within feedback JSON records. Training pipelines ingest clean, sanitized logs only.
 
 ## 10. Tests
-All tests passed successfully, including new validations verifying:
+Automated test suite validations verified:
 - Feedback creation and preservation.
 - Active learning queue prioritization logic.
 - Admin validation endpoints.

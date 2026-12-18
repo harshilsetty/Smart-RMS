@@ -1,6 +1,6 @@
 # Contributing to Smart RMS
 
-Thank you for your interest in contributing to Smart RMS! This document outlines the process for contributing to this academic prototype.
+Thank you for your interest in contributing to Smart RMS! This document outlines the process for contributing to this human-in-the-loop AI operations platform.
 
 ## Local Setup
 

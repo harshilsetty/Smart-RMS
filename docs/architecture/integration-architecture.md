@@ -2,7 +2,7 @@
 
 ## 1. Architectural Strategy
 
-Universities typically rely on heterogeneous legacy or proprietary systems (e.g., LPU UMS, Student Information Systems, Learning Management Systems, Attendance Gate Scanners, ERPs).
+Universities typically rely on heterogeneous legacy or proprietary systems (e.g., Institutional UMS, Student Information Systems, Learning Management Systems, Attendance Gate Scanners, ERPs).
 
 Direct hard-coded dependencies on proprietary APIs violate software maintainability and prevent development in sandbox environments.
 
@@ -19,7 +19,7 @@ Smart RMS solves this with an **Adapter Pattern**:
 UniversitySystemAdapter (Abstract Base Class)
     │
     ├── MockRMSAdapter              (Active in Dev - Serves synthetic data)
-    ├── FutureUMSAdapter            (Planned - LPU UMS/RMS Gateway)
+    ├── FutureUMSAdapter            (Planned - Institutional UMS/RMS Gateway)
     ├── FutureSISAdapter            (Planned - Student Information System)
     ├── FutureLMSAdapter            (Planned - Moodle / Blackboard / CMS)
     ├── FutureERPAdapter            (Planned - SAP / Oracle Student Financials)
@@ -65,7 +65,7 @@ classDiagram
 
 ## 3. Subsystem Integration Scenarios
 
-### 3.1. LPU UMS / RMS (Grievance Ingestion & Status Sync)
+### 3.1. Institutional UMS / RMS (Grievance Ingestion & Status Sync)
 - **Direction:** Bi-directional.
 - **Ingestion:** Webhook or polling mechanism fetching newly submitted RMS tickets.
 - **Sync:** When staff approve a resolution draft in Smart RMS, the approved text and closure code are pushed back to UMS to close the ticket in the student view.
@@ -75,7 +75,7 @@ classDiagram
 - **Privacy:** Information is pulled just-in-time and never retained in vector stores.
 
 ### 3.3. LMS (Learning Management System)
-- **Purpose:** Verify continuous assessment (CA) submission timestamps, quiz access logs, and teacher feedback for academic grade grievances.
+- **Purpose:** Verify coursework assessment (CA) submission timestamps, quiz access logs, and teacher feedback for academic grade grievances.
 
 ### 3.4. ERP & Accounts
 - **Purpose:** Query fee ledger balances, refund processing status, and payment gateway transaction references for fee-related tickets.

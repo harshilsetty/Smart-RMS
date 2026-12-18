@@ -68,7 +68,7 @@ gantt
   - Component-level confidence scores on AI analysis card.
   - Safely tagged domain entity chips.
   - Interactive NLP Evaluation page.
-- [x] 27/27 automated backend tests passing; frontend production build verified.
+- [x] Automated backend test suite and frontend production build verified.
 
 ### Milestone 2: Complete RMS Lifecycle & Operational Workflow (COMPLETED)
 - [x] Deterministic Finite State Machine (`NEW` → `INGESTED` → `ANALYZED` → `ROUTED` → `STAFF_REVIEW` → `IN_PROGRESS` → `WAITING_FOR_STUDENT` / `WAITING_FOR_DEPARTMENT` / `ESCALATED` → `RESOLVED` → `CLOSED`).
@@ -83,7 +83,7 @@ gantt
 - [x] Append-only audit trail logging all lifecycle events, actors, timestamps, and state diffs.
 - [x] 500+ synthetic ticket validation and local performance sanity checks.
 - [x] 17-step end-to-end integration test (`test_e2e_lifecycle.py`).
-- [x] 66/66 backend tests passing; frontend production build passing.
+- [x] Automated backend test suite and frontend production build verified.
 
 ### Milestone 3: Grounded RAG Knowledge System & Policy Retrieval (COMPLETED)
 - [x] Canonical policy corpus (7 approved synthetic policy documents, 35 statutory clauses).
@@ -110,7 +110,7 @@ gantt
 - [x] 120-ticket benchmark evaluation dataset (`evaluation_nlp_120.json`) with automated evaluator (`NLPEvaluator`).
 - [x] 500-ticket synthetic batch NLP analysis (0.38 ms avg NLP latency, 492.01 tickets/sec throughput).
 - [x] Upgraded Staff Copilot UI with structured entities, urgency badges, and explainability breakdown.
-- [x] 89/89 backend tests passing without regressions; frontend production build verified.
+- [x] Automated backend regression suite and frontend production build verified.
 
 ### Milestone 5: Classical ML Benchmark & Unified Staff Copilot (COMPLETED)
 - [x] Scientific evaluation of Model 0 (Deterministic), Model 1 (TF-IDF + Logistic Regression), Model 2 (TF-IDF + Calibrated Linear SVM), and Model 3 (Dense Sentence-Transformers) on a frozen, zero-leakage test split (seed 42).
@@ -120,7 +120,7 @@ gantt
 - [x] Unified Staff Copilot pipeline: PII Sanitization → NLP Intelligence → RAG Retrieval → Grounded Evidence → Draft Readiness.
 - [x] Strict "No-Source → No-Answer" refusal returning `INSUFFICIENT_EVIDENCE`.
 - [x] 500-ticket end-to-end benchmark: 253.2 tickets/sec throughput, 54.0% grounded drafts, 46.0% no-source refusals, 70.4% human review rate.
-- [x] 102/102 backend tests passing (all 89 prior baseline tests + 13 new ML tests); frontend production build verified.
+- [x] Automated backend ML and regression test suite verified; frontend production build verified.
 
 ### Milestone 6: Enterprise Telemetry & Adaptive Learning (Future)
 - Fine-tuned transformer classification for complex edge cases if justified by operational telemetry.

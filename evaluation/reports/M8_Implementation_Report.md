@@ -1,7 +1,7 @@
 # Smart RMS — Milestone 8 Production Readiness Report
 
 ## 1. Executive Summary
-Milestone 8 successfully transitions the Smart RMS prototype into a secure, auditable, and deployable production-ready architecture. We maintained the "AI Assists. Humans Decide" core principle by hardening the Model Governance API, enforcing environmental checks, and thoroughly auditing security/privacy boundaries. The repository is now clean and GitHub-ready for academic presentation.
+Milestone 8 successfully transitions the Smart RMS prototype into a secure, auditable, and deployable production-ready architecture. We maintained the "AI Assists. Humans Decide" core principle by hardening the Model Governance API, enforcing environmental checks, and thoroughly auditing security/privacy boundaries. The repository is now clean and ready for public release.
 
 ## 2. Production Configuration & Readiness
 - Created a safe `.env.example` template separating DEVELOPMENT and PRODUCTION profiles.
@@ -16,12 +16,12 @@ Milestone 8 successfully transitions the Smart RMS prototype into a secure, audi
 Dependency isolation has been enforced. If the NLP layer fails, deterministic rules trigger. If RAG fails or lacks context, the draft halts and demands human review. These fallbacks prevent silent hallucination failures in production.
 
 ## 5. Testing and Deployment
-- Backend tests passing: **109 / 109** (including `numpy` dependency fix required for semantic similarity).
+- Backend regression suite verified via `pytest` (including `numpy` dependency fix required for semantic similarity).
 - Frontend Build: `npm run build` completed successfully resulting in optimized, deployable static assets.
 - Dependency validation achieved by isolating `requirements.txt` execution inside `.venv`.
 
 ## 6. Known Limitations
-- The system currently leverages a `MockRMSAdapter`. Integration with the LPU UMS requires authorized IT personnel to implement the documented `UniversitySystemAdapter` methods.
+- The system currently leverages a `MockRMSAdapter`. Integration with an institutional UMS requires authorized IT personnel to implement the documented `UniversitySystemAdapter` methods.
 - The `ModelRegistryService` uses a local flat-file JSON datastore, suitable for a prototype but requires migration to a relational database for large-scale clustered deployment.
 - True Active Learning model promotion is constrained by the small volume of synthetic organic errors currently available to train on.
 

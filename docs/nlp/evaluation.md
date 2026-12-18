@@ -70,7 +70,7 @@ All scores represent **actual measured runtime metrics** calculated by `scripts/
 ## 4. Top Failure Patterns & Error Analysis
 
 1. **Academic vs Examination Mark Discrepancies**:
-   - Discrepancies in internal Continuous Assessment (CA) belong to `Academic Affairs`, whereas end-term re-evaluations belong to `Examination Branch`. Without explicit mention of "end term" or "CA", slight overlap occurs.
+   - Discrepancies in internal Coursework Assessment (CA) belong to `Academic Affairs`, whereas end-term re-evaluations belong to `Examination Branch`. Without explicit mention of "end term" or "CA", slight overlap occurs.
 2. **Terse Ambiguous Queries**:
    - Queries like `"My issue is not solved"` are properly caught as `UNKNOWN` ($0.30$ confidence), but slightly longer queries containing generic words (`"fees"`) require cautious thresholding to avoid false confidence.
 3. **Multi-Issue Complaints**:

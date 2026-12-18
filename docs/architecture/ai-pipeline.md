@@ -48,7 +48,7 @@ Derived directly from the official university grievance categories:
 1. `HOSTEL_MAINTENANCE`: Room appliances, electrical fixtures, water leakage, mess hygiene, carpentry.
 2. `FEE_PAYMENT`: Online gateway timeout, double deductions, fee ledger reconciliation, refund processing.
 3. `EXAMINATION`: Hall ticket/admit card clearance holds, datesheet timetable clashes, re-evaluation marksheet updates.
-4. `ACADEMIC`: Continuous Assessment (CA) rubric discrepancies, grade ledger corrections, elective registration, mentor approvals.
+4. `ACADEMIC`: Coursework Assessment (CA) rubric discrepancies, grade ledger corrections, elective registration, mentor approvals.
 5. `ATTENDANCE`: Medical leave condonation (hospitalization, dengue, surgery), sports duty leave, biometric machine sync errors.
 6. `SCHOLARSHIP`: National Scholarship Portal (NSP) verification, Post-Matric (PMS) renewal, merit concession adjustments.
 7. `IT_SUPPORT`: Fortinet Wi-Fi MAC registration quotas, UMS credential lockout, student mailbox storage quotas.

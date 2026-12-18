@@ -2,18 +2,18 @@
 
 ## Supported Versions
 
-Currently, the Smart RMS prototype is supported strictly as a non-production academic demonstration. 
+Currently, Smart RMS is maintained as a reference prototype operating strictly on synthetic data fixtures. 
 The current version `1.0.0` is the only supported version.
 
 ## Synthetic Data Policy
 The Smart RMS project is explicitly engineered to process **synthetic data only**. 
-Under no circumstances should this repository or its instances connect to live LPU production databases or contain genuine student PII (Personally Identifiable Information). All testing, benchmarking, and ML evaluation MUST use the provided synthetic benchmark datasets.
+Under no circumstances should this repository or its instances connect to live institutional production databases or contain genuine student PII (Personally Identifiable Information). All testing, benchmarking, and ML evaluation MUST use the provided synthetic benchmark datasets.
 
 ## Vulnerability Reporting Guidance
 If you discover a potential vulnerability within the Smart RMS architecture (e.g. prompt injection, PII redaction leakage, or RBAC bypassing):
 
 1. **Do not disclose the issue publicly** on GitHub.
-2. Please send a detailed report via private communication to the academic maintainers of the project.
+2. Please send a detailed report via private communication to the project maintainers.
 3. Include the exact reproduction steps, impact assessment, and potential mitigations.
 
 ## Secrets Policy

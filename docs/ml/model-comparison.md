@@ -20,7 +20,7 @@
 ## 2. In-Depth Error Analysis & Failure Profiles
 
 ### Substring Collision Errors in Model 0
-- **Problem**: Substring tokenization in Model 0 suffered from collisions where root keywords like `ca` (Continuous Assessment) matched substrings inside words such as `cafeteria`, `campus`, and `application`.
+- **Problem**: Substring tokenization in Model 0 suffered from collisions where root keywords like `ca` (Coursework Assessment) matched substrings inside words such as `cafeteria`, `campus`, and `application`.
 - **Result**: In Model 0, `EVAL-RMS-060` ("campus cafeteria lunch hours") and `EVAL-NLP-119` ("campus stationery shop charges") were misclassified as `ACADEMIC` instead of `GENERAL_INQUIRY`.
 - **Resolution**: Models 1, 2, and 3 use word-level n-gram tokenization and dense embeddings, completely eliminating substring collisions.
 

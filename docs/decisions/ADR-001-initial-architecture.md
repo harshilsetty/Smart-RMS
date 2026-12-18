@@ -11,7 +11,7 @@ We needed to establish the foundational architecture, framework stack, AI abstra
 - **Product Principle:** "AI assists, humans decide." No autonomous, unverified commitments.
 - **Data Privacy:** Synthetic data in development; automated PII redaction before vector or LLM submission.
 - **Provider Independence:** AI services and vector databases must run out-of-the-box in local development with deterministic mock adapters, without demanding external API keys.
-- **Interoperability:** Pluggable adapter interfaces for university systems (such as LPU UMS/RMS) without assuming private production APIs exist during initial phases.
+- **Interoperability:** Pluggable adapter interfaces for university systems (such as institutional UMS/RMS) without assuming private production APIs exist during initial phases.
 - **High Developer Ergonomics:** Clean separation of concerns, fast feedback loops, and type safety.
 
 ---

@@ -32,7 +32,7 @@ Primary mapping originates from intent, but domain entity cues provide safety ov
 - If `hostel_block` or `room_number` is present and issue relates to physical maintenance $\to$ `Hostel Affairs`.
 - If `currency_amount`, `bank_name`, or `fee` is present $\to$ `Accounts & Finance`.
 - If `admit card`, `datesheet clash`, or `clearance hold` is present $\to$ `Examination Branch`.
-- If `course_code` or continuous assessment marks are disputed $\to$ `Academic Affairs`.
+- If `course_code` or coursework assessment marks are disputed $\to$ `Academic Affairs`.
 - If medical leave or condonation is requested $\to$ `Student Welfare`.
 - If `nsp` or scholarship verification is mentioned $\to$ `Scholarship Section`.
 - If campus Wi-Fi, MAC address, or portal credentials are cited $\to$ `IT Services`.
